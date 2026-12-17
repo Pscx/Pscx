@@ -664,3 +664,8 @@ Tests for well formedness and optionally validates against XML Schema.
 #### `Write-Zip`
 
 Create ZIP format archive files from pipeline or parameter input.
+
+## See also
+
+[PowerShell Pro Obfuscator](https://www.pelock.com/products/powershell-pro-obfuscator) ([VS Code extension](https://github.com/PELock/PowerShell-Pro-Obfuscator-VSCode-Extension)) — community module suite.
+
